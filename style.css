@@ -1754,5 +1754,22 @@ footer {
         gap: 5px;
 
     }
+    .glider-media {
+        width: 100%;
+        height: 320px;
+        overflow: hidden;
+        border: 1px solid #333;
+        background: #1a1a1a;
+    }
 
+    .glider-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: none;
+    }
+
+    .glider-media img.active-media {
+        display: block;
+    }
 }
