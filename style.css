@@ -745,6 +745,110 @@ body {
 
 
 /* =====================================================
+   CAPABILITIES PROCESS
+===================================================== */
+
+.capabilities-process {
+
+    margin-top: 75px;
+
+    padding-top: 65px;
+
+    border-top: 1px solid #303030;
+
+}
+
+
+.process-heading {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+
+    gap: 70px;
+
+    align-items: end;
+
+}
+
+
+.process-heading h3 {
+
+    max-width: 720px;
+
+    margin-top: 14px;
+
+    color: #fff;
+
+    font-size: clamp(2rem, 3.8vw, 3.5rem);
+
+    line-height: 0.98;
+
+    letter-spacing: -0.05em;
+
+}
+
+
+.process-heading > p {
+
+    margin-bottom: 4px;
+
+    color: #999;
+
+    font-size: 0.9rem;
+
+    line-height: 1.7;
+
+}
+
+
+.capabilities-process .workflow {
+
+    margin-top: 42px;
+
+}
+
+
+.capabilities-process .workflow-step {
+
+    min-height: 165px;
+
+    background: #181818;
+
+    border-color: #343434;
+
+}
+
+
+.capabilities-process .workflow-step span {
+
+    color: #777;
+
+}
+
+
+.capabilities-process .workflow-step strong {
+
+    color: #fff;
+
+}
+
+
+.capabilities-process .workflow-step p {
+
+    color: #999;
+
+}
+
+
+.capabilities-process .workflow-arrow {
+
+    color: #777;
+
+}
+
+
+/* =====================================================
    WORKFLOW
 ===================================================== */
 
@@ -833,6 +937,71 @@ body {
     background: #111;
 
     color: white;
+
+}
+
+
+.projects-section .container {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.projects-section .section-heading {
+
+    order: 1;
+
+}
+
+
+.projects-group {
+
+    order: 2;
+
+}
+
+
+.laboratory-group {
+
+    order: 3;
+
+    margin-top: 85px;
+
+}
+
+
+.project-group-heading {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 0.8fr);
+
+    gap: 50px;
+
+    align-items: end;
+
+    margin-bottom: 28px;
+
+}
+
+
+.project-group-heading .eyebrow {
+
+    margin-bottom: 10px;
+
+}
+
+
+.project-group-heading h3 {
+
+    max-width: 620px;
+
+    font-size: 1.45rem;
+
+    line-height: 1.15;
 
 }
 
@@ -1669,6 +1838,24 @@ footer {
     }
 
 
+    .project-group-heading {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+
+    .process-heading {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+
     .strip-grid {
 
         grid-template-columns:
@@ -1742,6 +1929,15 @@ footer {
     .section {
 
         padding: 75px 0;
+
+    }
+
+
+    .capabilities-process {
+
+        margin-top: 55px;
+
+        padding-top: 50px;
 
     }
 
