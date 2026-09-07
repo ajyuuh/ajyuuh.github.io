@@ -969,25 +969,32 @@
 
 
 
-                <div class="glider-media">
+                <div class="glider-media" aria-label="Solar-powered autonomous glider media gallery">
 
-                    <img 
-                        src="assets/autonomous-glider/image1.png" 
-                        alt="Solar Powered Autonomous Glider"
-                        class="active-media"
-                    >
+                    <img class="glider-slide active-media" src="assets/autonomous-glider/image1.png" alt="Solar-powered autonomous glider">
 
-                    <img 
-                        src="assets/autonomous-glider/image2.png" 
-                        alt="Glider Development"
-                    >
+                    <img class="glider-slide" src="assets/autonomous-glider/image2.png" alt="Glider development">
 
-                    <img 
-                        src="assets/autonomous-glider/image3.png" 
-                        alt="Glider Fabrication"
-                    >
+                    <img class="glider-slide" src="assets/autonomous-glider/image3.png" alt="Glider fabrication">
 
-                </div>
+                    <video class="glider-slide" muted playsinline preload="metadata" aria-label="Glider flight video one">
+                        <source src="assets/autonomous-glider/video1.mp4" type="video/mp4">
+                    </video>
+
+                    <video class="glider-slide" muted playsinline preload="metadata" aria-label="Glider flight video two">
+                        <source src="assets/autonomous-glider/video2.mp4" type="video/mp4">
+                    </video>
+
+                    <button class="glider-control glider-prev" type="button" aria-label="Show previous glider media">&#8592;</button>
+                    <button class="glider-control glider-next" type="button" aria-label="Show next glider media">&#8594;</button>
+
+                    <div class="glider-thumbnails" role="tablist" aria-label="Choose glider media">
+                        <button class="glider-thumbnail active-thumbnail" type="button" role="tab" aria-selected="true" aria-label="Show image 1">01</button>
+                        <button class="glider-thumbnail" type="button" role="tab" aria-selected="false" aria-label="Show image 2">02</button>
+                        <button class="glider-thumbnail" type="button" role="tab" aria-selected="false" aria-label="Show image 3">03</button>
+                        <button class="glider-thumbnail video-thumbnail" type="button" role="tab" aria-selected="false" aria-label="Show video 1">&#9654; 01</button>
+                        <button class="glider-thumbnail video-thumbnail" type="button" role="tab" aria-selected="false" aria-label="Show video 2">&#9654; 02</button>
+                    </div>
 
                 </div>
 
@@ -1862,7 +1869,7 @@
 
 
 
-<script src="script.js"></script>
+<script src="script.js?v=4"></script>
 
 </body>
 

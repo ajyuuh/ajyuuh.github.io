@@ -91,3 +91,112 @@ document
         });
 
     });
+
+
+/* =====================================================
+   GLIDER MEDIA GALLERY
+===================================================== */
+
+document
+    .querySelectorAll(".glider-media")
+    .forEach(gallery => {
+
+        const slides = Array.from(
+            gallery.querySelectorAll(".glider-slide")
+        );
+
+        const thumbnails = Array.from(
+            gallery.querySelectorAll(".glider-thumbnail")
+        );
+
+        const previousButton =
+            gallery.querySelector(".glider-prev");
+
+        const nextButton =
+            gallery.querySelector(".glider-next");
+
+        let currentIndex = 0;
+        const showSlide = index => {
+
+            currentIndex =
+                (index + slides.length) % slides.length;
+
+            slides.forEach((slide, slideIndex) => {
+
+                const isActive = slideIndex === currentIndex;
+
+                slide.classList.toggle("active-media", isActive);
+
+                if (slide.tagName === "VIDEO") {
+
+                    if (isActive) {
+
+                        slide.currentTime = 0;
+                        slide.play().catch(() => {});
+
+                    } else {
+
+                        slide.pause();
+
+                    }
+
+                }
+
+            });
+
+
+            thumbnails.forEach((thumbnail, thumbnailIndex) => {
+
+                const isActive = thumbnailIndex === currentIndex;
+
+                thumbnail.classList.toggle("active-thumbnail", isActive);
+                thumbnail.setAttribute("aria-selected", isActive);
+
+            });
+
+        };
+
+
+        const selectSlide = index => {
+
+            showSlide(index);
+
+        };
+
+
+        gallery.addEventListener("click", event => {
+
+            const target = event.target.closest("button");
+
+            if (!target) {
+
+                return;
+
+            }
+
+            if (target === previousButton) {
+
+                selectSlide(currentIndex - 1);
+
+            } else if (target === nextButton) {
+
+                selectSlide(currentIndex + 1);
+
+            } else {
+
+                const thumbnailIndex = thumbnails.indexOf(target);
+
+                if (thumbnailIndex !== -1) {
+
+                    selectSlide(thumbnailIndex);
+
+                }
+
+            }
+
+        });
+
+
+        showSlide(currentIndex);
+
+    });
